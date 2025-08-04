@@ -1,4 +1,4 @@
-# Simple Git Implementation (JavaScript)
+# Simple Git Implementation
 
 This project is a minimal in-memory simulation of basic Git functionality, implemented in JavaScript. It demonstrates how commits, branches, and checkouts work at a conceptual level.
 
